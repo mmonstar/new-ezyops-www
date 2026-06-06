@@ -1,0 +1,39 @@
+import HeroSection from '@/components/home/HeroSection';
+import AnchorNav from '@/components/home/AnchorNav';
+import StructureSection from '@/components/home/StructureSection';
+import ServiceSection from '@/components/home/ServiceSection';
+import DesignSection from '@/components/home/DesignSection';
+import FunctionSection from '@/components/home/FunctionSection';
+import EzyhubSection from '@/components/home/EzyhubSection';
+import ShoppingSection from '@/components/home/ShoppingSection';
+import ExpansionSection from '@/components/home/ExpansionSection';
+import SellerSection from '@/components/home/SellerSection';
+import SalesSection from '@/components/home/SalesSection';
+import CalculateSection from '@/components/home/CalculateSection';
+import AppSection from '@/components/home/AppSection';
+import RelocationSection from '@/components/home/RelocationSection';
+import PlugSection from '@/components/home/PlugSection';
+import FootBannerSection from '@/components/home/FootBannerSection';
+
+export default function HomePage() {
+  return (
+    <>
+      <HeroSection />
+      <AnchorNav />
+      <StructureSection />
+      <ServiceSection />
+      <DesignSection />
+      <FunctionSection />
+      <EzyhubSection />
+      <ShoppingSection />
+      <ExpansionSection />
+      <SellerSection />
+      <SalesSection />
+      <CalculateSection />
+      <AppSection />
+      <RelocationSection />
+      <PlugSection />
+      <FootBannerSection />
+    </>
+  );
+}

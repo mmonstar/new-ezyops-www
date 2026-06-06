@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko" class="L=error">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="format-detection" content="telephone=no, address=no, email=no">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="mobile-web-app-capable" content="yes">
+
+	<!-- <link rel='shortcut icon' href="https://img.mmonsolution.com/mall/ui/pc/common/favicon.ico"> -->
+
+	<!-- 소셜태그 -->
+	<meta property="og:title" content="">
+	<meta property="og:description" content="">
+	<meta property="og:image" content="">
+	<meta property="og:url" content="">
+	<meta property="og:site_name" content="">
+	<!--// 소셜태그 -->
+
+	<title>(오류-404) 페이지를 찾을 수 없습니다 - EzyOps</title>
+
+    <link rel="stylesheet" href="https://www.ezyops.co.kr/css/app.css?id=6a53ad3517faa2154b6675ef230c9647">
+
+    <script src="/js/modules.js"></script>
+    <script src="/js/min/axios.lib.js"></script>
+    <script src="/js/min/app.lib.js"></script>
+    <script src="/js/min/app_common.js"></script>
+    <script src="/js/min/app_page-common.js"></script>
+
+	<!-- Google Tag Manager -->
+<script>
+    (function(w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start': new Date().getTime(),
+            event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s),
+            dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-MNVLMS6J');
+</script>
+<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16543141516"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-16543141516');
+</script></head>
+<body>
+	<div id="mm_app" class="mm_app">
+		<!-- 스킵 -->
+		<nav class="mm_skip">
+			<ul>
+				<li><a href="#mm_body" data-href="{ '_type': 'anchor' }">본문바로가기</a></li>
+			</ul>
+		</nav>
+		<!-- 스킵 -->
+
+		<!-- 화면 -->
+		<div class="mm_view L=error">
+			<!-- 내용 -->
+			<div id="mm_body" class="mm_page">
+				<!-- 본문 -->
+				<div class="mm_page-content">
+					<!-- (D) 실제 내용을 추가하는 부분입니다. -->
+                        <div class="m_error">
+        <i class="image_error"><img src="https://www.ezyops.co.kr/ui/pc/image/common/error_404.png" alt="오류 404"></i>
+        <h1><b>해당 페이지가 삭제 또는 변경되었거나 일시적인 오류로 표시할 수 없습니다</b></h1>
+        <p>문제를 해결하기 위해 열심히 노력하고 있습니다.<br> 이용에 불편을 드려 죄송합니다. 잠시 후 다시 이용 부탁드립니다.</p>
+        <div class="mm_foot">
+            <div class="mm_btn_box">
+                <a class="btn_prev" href="javascript:history.back()"><i class="ico_prev"></i><b>이전 페이지</b></a>
+                <a class="btn_home" href="/"><b>메인으로</b><i class="ico_next"></i></a>
+            </div>
+        </div>
+    </div>
+				</div>
+				<!--// 본문 -->
+			</div>
+			<!--// 내용 -->
+		</div>
+		<!--// 화면 -->
+	</div>
+</body>
+</html>

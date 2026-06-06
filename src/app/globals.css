@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  --color-text-primary: #101010;
+  --color-text-secondary: #4a4a4a;
+  --color-surface-raised: #f6fafe;
+  --color-surface-strong: #e8f1f9;
+  --color-surface-muted: #ffffff;
+  --color-surface-base: #000000;
+  --color-border-muted: #eeeeee;
+  --radius-md: 24px;
+  --radius-xl: 100px;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-marquee-reverse: marquee-reverse 40s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes marquee-reverse {
+    from {
+      transform: translateX(-50%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text-primary);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+
+::selection {
+  background-color: #e8f1f9;
+}
+
+/* Fade-in helper used by FadeIn component */
+.fade-init {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 400ms ease-out,
+    transform 400ms ease-out;
+}
+
+.fade-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hide scrollbar for the anchor nav on mobile */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
