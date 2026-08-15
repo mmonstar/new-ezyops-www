@@ -10,35 +10,28 @@ const INQUIRY_TYPES = ['견적 요청', '쇼핑몰 이전 지원', '제휴 문�
 
 type SubmitState = 'idle' | 'loading' | 'success' | 'error';
 
+// Rendered by ContactModalProvider only while the modal is open, so mounting
+// is what resets the form — no state-resetting effect needed.
 export default function ContactModal() {
-  const { isOpen, close, inquiryType } = useContactModal();
+  const { close, inquiryType } = useContactModal();
   const [submitState, setSubmitState] = useState<SubmitState>('idle');
   const [errorMessage, setErrorMessage] = useState('');
   const [type, setType] = useState(inquiryType);
 
   useEffect(() => {
-    if (isOpen) {
-      setType(inquiryType);
-      setSubmitState('idle');
-      setErrorMessage('');
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
+    document.body.style.overflow = 'hidden';
     return () => {
       document.body.style.overflow = '';
     };
-  }, [isOpen, inquiryType]);
+  }, []);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') close();
     };
-    if (isOpen) window.addEventListener('keydown', onKeyDown);
+    window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [isOpen, close]);
-
-  if (!isOpen) return null;
+  }, [close]);
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();

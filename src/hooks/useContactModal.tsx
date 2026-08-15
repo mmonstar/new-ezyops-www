@@ -40,7 +40,8 @@ export function ContactModalProvider({ children }: { children: ReactNode }) {
   return (
     <ContactModalContext.Provider value={value}>
       {children}
-      <ContactModal />
+      {/* Mounted only while open, so every open starts from fresh state. */}
+      {isOpen && <ContactModal />}
     </ContactModalContext.Provider>
   );
 }

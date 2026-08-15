@@ -34,11 +34,15 @@ export default function Header() {
   const [supportOpen, setSupportOpen] = useState(false);
   const [extraOpen, setExtraOpen] = useState(false);
 
-  useEffect(() => {
+  // Close every menu on navigation. Done during render (not in an effect) so
+  // the new route never paints a frame with the previous page's menu open.
+  const [prevPathname, setPrevPathname] = useState(pathname);
+  if (prevPathname !== pathname) {
+    setPrevPathname(pathname);
     setMobileOpen(false);
     setSupportOpen(false);
     setExtraOpen(false);
-  }, [pathname]);
+  }
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : '';

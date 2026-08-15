@@ -21,6 +21,10 @@ export function useInView<T extends HTMLElement = HTMLDivElement>({
     if (!el) return;
 
     if (typeof IntersectionObserver === 'undefined') {
+      // Fallback for environments without IntersectionObserver: reveal at once.
+      // Can't be a lazy useState initializer — IO is always undefined during
+      // SSR, which would make the server render `true` and hydration `false`.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setInView(true);
       return;
     }
