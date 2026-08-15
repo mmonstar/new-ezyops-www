@@ -46,8 +46,11 @@ public/
 | Variable | Description |
 |----------|-------------|
 | `RESEND_API_KEY` | Resend API 키 (필수, 로컬은 `.env.local`) |
-| `CONTACT_EMAIL_TO` | 견적 수신 이메일 (기본: mmonstar@mmonstar.co.kr) |
-| `CONTACT_EMAIL_FROM` | 발신 주소 (테스트: onboarding@resend.dev) |
+| `CONTACT_EMAIL_TO` | 견적 수신 이메일 (운영: `mmonstar@mmonstar.co.kr`) |
+| `CONTACT_EMAIL_FROM` | 발신 주소 (운영: `EzyOps <noreply@mmonstar.co.kr>`) |
+
+Resend에서 검증된 도메인은 `mmonstar.co.kr` 뿐이다. `ezyops.co.kr`은 미검증이므로
+발신 주소로 쓰면 전송이 실패한다.
 
 로컬 개발:
 ```bash
@@ -64,19 +67,25 @@ vercel env rm RESEND_API_KEY production
 
 ## Deployment
 
+**Vercel Git 연동이 없다.** GitHub에 push해도 배포되지 않으므로, 배포는 반드시 CLI로 직접 해야 한다.
+
 ```bash
-# 코드 변경 → GitHub push → Vercel 배포
-git add . && git commit -m "..." && git push
-vercel --prod
+git add . && git commit -m "..." && git push   # 코드 이력만 남음 — 배포 안 됨
+vercel --prod --yes                            # 실제 프로덕션 배포
+vercel ls                                      # 배포 상태 확인 (● Ready)
 ```
 
-- GitHub: `mmonstar/new-ezyops-www` (private)
+- GitHub: `mmonstar/new-ezyops-www` (private) — 코드 보관용, 배포 트리거 아님
 - Vercel project: `mmonstar-s-projects/new-ezyops-www`
-- Production URL: Vercel 대시보드에서 확인
+- Production: `https://www.ezyops.co.kr` (apex `ezyops.co.kr`는 www로 308 리다이렉트)
+  - Vercel 별칭: `new-ezyops-www.vercel.app`
+- **계정 주의**: gh / vercel 모두 `mmonstar` 계정이어야 한다. `minsuhya` 계정이면
+  `git push`는 403, `vercel` 명령은 Not authorized로 실패한다.
+  전환: `gh auth switch --user mmonstar`
 
 ## Key Conventions
 
-- **이미지**: `next/image` 미사용, `<img>` 직접 사용 (공개 마케팅 이미지)
+- **이미지**: `next/image`의 `<Image>` 사용 (홈 섹션·갤러리·Carousel 등 전반). 날 `<img>`는 쓰지 않음
 - **스타일**: Tailwind CSS v4 (PostCSS 기반), 커스텀 색상은 `globals.css`에서 CSS 변수로 관리
 - **폰트**: Pretendard (CDN), `layout.tsx`의 `<link>` 태그로 로드
 - **연락처 모달**: `useContactModal` 훅으로 어디서든 open 가능
