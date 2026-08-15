@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useContactModal } from '@/hooks/useContactModal';
@@ -199,8 +200,10 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Mobile menu */}
-      {mobileOpen && (
+      {/* Mobile menu — portaled to <body> because the header's backdrop-blur
+          makes it the containing block for fixed descendants, which would
+          collapse this overlay (top-16 + bottom-0) to 0 height. */}
+      {mobileOpen && createPortal(
         <div className="fixed inset-x-0 bottom-0 top-16 z-50 overflow-y-auto bg-white px-5 py-6 lg:hidden">
           <nav className="flex flex-col" aria-label="모바일 메뉴">
             <a
@@ -286,7 +289,8 @@ export default function Header() {
               견적 요청
             </button>
           </nav>
-        </div>
+        </div>,
+        document.body
       )}
     </header>
   );
