@@ -67,15 +67,10 @@ vercel env rm RESEND_API_KEY production
 
 ## Deployment
 
-**Vercel Git 연동이 없다.** GitHub에 push해도 배포되지 않으므로, 배포는 반드시 CLI로 직접 해야 한다.
+`main`에 push하면 Vercel이 프로덕션에 자동 배포한다. 다른 브랜치는 미리보기로만 배포된다.
+실사이트에 바로 나가므로 `main`에 push하기 전에 `npm run lint`와 `npm run build`를 확인한다.
 
-```bash
-git add . && git commit -m "..." && git push   # 코드 이력만 남음 — 배포 안 됨
-vercel --prod --yes                            # 실제 프로덕션 배포
-vercel ls                                      # 배포 상태 확인 (● Ready)
-```
-
-- GitHub: `mmonstar/new-ezyops-www` (private) — 코드 보관용, 배포 트리거 아님
+- GitHub: `mmonstar/new-ezyops-www` (public) — `main`이 프로덕션 배포 브랜치
 - Vercel project: `mmonstar-s-projects/new-ezyops-www`
 - Production: `https://www.ezyops.co.kr` (apex `ezyops.co.kr`는 www로 308 리다이렉트)
   - Vercel 별칭: `new-ezyops-www.vercel.app`

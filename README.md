@@ -50,8 +50,8 @@ Resend 무료 플랜 사용 시 발신 주소는 `onboarding@resend.dev` 사용 
 ## 배포
 
 ```bash
-# 프로덕션 배포
-vercel --prod
+# 프로덕션 배포 (main에 push하면 자동 배포)
+git push origin main
 
 # 환경변수 추가
 vercel env add RESEND_API_KEY production
