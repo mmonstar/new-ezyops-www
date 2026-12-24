@@ -50,7 +50,7 @@ export default function Footer() {
                 <option value="" disabled>
                   사이트 선택
                 </option>
-                <option value="https://ezybrand.co.kr">이지브랜드</option>
+                <option value="https://brand.ezyops.co.kr">이지브랜드</option>
               </select>
             </label>
           </div>
