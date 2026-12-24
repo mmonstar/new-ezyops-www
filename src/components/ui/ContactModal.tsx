@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type FormEvent } from 'react';
 import { useContactModal } from '@/hooks/useContactModal';
+import { trackInquirySubmitted } from '@/lib/analytics';
 
 const IDEATION_PLACEHOLDER =
   '벤치마킹 사이트:\n컨셉:\n브랜드 수:\n상품 수:\n운영 중 사이트:\n기타:';
@@ -69,6 +70,7 @@ export default function ContactModal() {
         throw new Error(data?.error ?? '전송에 실패했습니다.');
       }
 
+      trackInquirySubmitted();
       setSubmitState('success');
     } catch (err) {
       setSubmitState('error');

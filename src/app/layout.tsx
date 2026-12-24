@@ -3,6 +3,7 @@ import './globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import FloatingSidebar from '@/components/layout/FloatingSidebar';
+import GoogleTag from '@/components/analytics/GoogleTag';
 import { ContactModalProvider } from '@/hooks/useContactModal';
 
 export const metadata: Metadata = {
@@ -54,6 +55,7 @@ export default function RootLayout({
           <Footer />
           <FloatingSidebar />
         </ContactModalProvider>
+        <GoogleTag />
       </body>
     </html>
   );

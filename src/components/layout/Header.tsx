@@ -32,7 +32,6 @@ export default function Header() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [supportOpen, setSupportOpen] = useState(false);
-  const [extraOpen, setExtraOpen] = useState(false);
 
   // Close every menu on navigation. Done during render (not in an effect) so
   // the new route never paints a frame with the previous page's menu open.
@@ -41,7 +40,6 @@ export default function Header() {
     setPrevPathname(pathname);
     setMobileOpen(false);
     setSupportOpen(false);
-    setExtraOpen(false);
   }
 
   useEffect(() => {
@@ -87,10 +85,7 @@ export default function Header() {
           <div className="relative">
             <button
               type="button"
-              onClick={() => {
-                setSupportOpen((v) => !v);
-                setExtraOpen(false);
-              }}
+              onClick={() => setSupportOpen((v) => !v)}
               className="flex items-center gap-1 text-sm font-medium text-[#4a4a4a] transition hover:text-[#101010]"
               aria-expanded={supportOpen}
             >
@@ -135,41 +130,6 @@ export default function Header() {
                     </Link>
                   )
                 )}
-              </div>
-            )}
-          </div>
-
-          {/* 부가서비스 dropdown */}
-          <div className="relative">
-            <button
-              type="button"
-              onClick={() => {
-                setExtraOpen((v) => !v);
-                setSupportOpen(false);
-              }}
-              className="flex items-center gap-1 text-sm font-medium text-[#4a4a4a] transition hover:text-[#101010]"
-              aria-expanded={extraOpen}
-            >
-              부가서비스
-              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" className={`transition-transform duration-[400ms] ${extraOpen ? 'rotate-180' : ''}`}>
-                <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </button>
-            {extraOpen && (
-              <div className="absolute left-1/2 top-full mt-3 w-64 -translate-x-1/2 rounded-2xl border border-[#eeeeee] bg-white py-2 shadow-lg">
-                <a
-                  href="https://ezybrand.co.kr"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block px-5 py-3 transition hover:bg-[#f6fafe]"
-                >
-                  <span className="block text-sm font-semibold text-[#101010]">
-                    이지브랜드
-                  </span>
-                  <span className="mt-0.5 block text-xs text-[#4a4a4a]">
-                    브랜드 홈페이지·SNS구축 솔루션
-                  </span>
-                </a>
               </div>
             )}
           </div>
@@ -265,21 +225,6 @@ export default function Header() {
                   )
                 )}
               </div>
-            </div>
-
-            <div className="border-b border-[#eeeeee] py-4">
-              <p className="mb-2 text-base font-semibold">부가서비스</p>
-              <a
-                href="https://ezybrand.co.kr"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block py-1.5 text-sm text-[#4a4a4a]"
-              >
-                이지브랜드{' '}
-                <span className="text-xs text-[#999]">
-                  브랜드 홈페이지·SNS구축 솔루션
-                </span>
-              </a>
             </div>
 
             <button
