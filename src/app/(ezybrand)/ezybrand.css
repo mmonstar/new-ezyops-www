@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  --font-display: var(--font-blinker), "Pretendard", sans-serif;
+
+  --breakpoint-tablet: 810px;
+  --breakpoint-desktop: 1200px;
+  --breakpoint-wide: 1920px;
+
+  --color-ink: #101010;
+  --color-ink-soft: #4a4a4a;
+  --color-ink-muted: #6a6a6a;
+  --color-ink-faint: #888888;
+  --color-on-dark-muted: #b8b8b9;
+  --color-panel-dark: #2b2b2b;
+  --color-surface: #fafafa;
+  --color-field: #f5f5f5;
+  --color-line: #e6e6e6;
+  --color-line-strong: #dcdcdc;
+  --color-brand: #117ee9;
+
+  --animate-ticker: ticker var(--ticker-duration, 30s) linear infinite;
+  --animate-intro-text: intro-text 1s cubic-bezier(0.44, 0, 0, 1) both;
+  --animate-intro-circle: intro-circle 1s ease-in-out both;
+
+  @keyframes ticker {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes intro-text {
+    from {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+  }
+
+  @keyframes intro-circle {
+    from {
+      width: 100px;
+      height: 100px;
+    }
+    to {
+      width: 250vmax;
+      height: 250vmax;
+    }
+  }
+}
+
+/* Type scale carried over from the original design: phone, tablet, desktop, wide */
+@utility type-title {
+  @apply text-[25px] leading-[1.4] font-bold tablet:text-[30px] desktop:text-[38px] wide:text-[44px];
+}
+@utility type-heading {
+  @apply text-[22px] leading-[1.4] font-semibold tablet:text-[24px] desktop:text-[30px] wide:text-[36px];
+}
+@utility type-subheading {
+  @apply text-[20px] leading-[1.4] font-semibold desktop:text-[24px] wide:text-[28px];
+}
+@utility type-lead {
+  @apply text-[20px] leading-[1.4] font-medium wide:text-[24px];
+}
+@utility type-body {
+  @apply text-[14px] leading-[1.4] font-medium desktop:text-[16px] wide:text-[18px];
+}
+@utility type-body-lg {
+  @apply text-[16px] leading-[1.4] font-medium wide:text-[20px];
+}
+@utility type-body-fixed {
+  @apply text-[16px] leading-[1.4] font-medium;
+}
+
+@utility section-x {
+  @apply px-5 tablet:px-[60px] desktop:px-[100px] wide:px-[280px];
+}
+@utility section-top {
+  @apply pt-20 tablet:pt-[100px] desktop:pt-40;
+}
+@utility section-bottom {
+  @apply pb-20 tablet:pb-[100px] desktop:pb-40;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+summary {
+  cursor: pointer;
+}
+
+/* Fade-in helper used by the shared FadeIn component */
+.fade-init {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 500ms ease-out,
+    transform 500ms ease-out;
+}
+.fade-show {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .fade-init {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .animate-ticker,
+  .animate-intro-text {
+    animation: none;
+  }
+}

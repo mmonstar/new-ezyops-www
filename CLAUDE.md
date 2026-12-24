@@ -19,14 +19,18 @@ vercel --prod    # Vercel 프로덕션 배포
 ```
 src/
   app/
-    page.tsx              # 홈 (13개 섹션 조합)
-    layout.tsx            # root layout, SEO metadata, Pretendard font
-    plan/page.tsx         # 서비스 플랜
-    theme/page.tsx        # 테마 갤러리
-    reference/page.tsx    # 레퍼런스
-    guide/page.tsx        # 영상 가이드
-    support/page.tsx      # 쇼핑몰 이전 지원
-    policy/page.tsx       # 이용약관 / 개인정보처리방침
+    (ezyops)/             # 이지옵스 본 사이트 (자체 root layout)
+      page.tsx              # 홈 (13개 섹션 조합)
+      layout.tsx            # root layout, SEO metadata, Pretendard font
+      plan/page.tsx         # 서비스 플랜
+      theme/page.tsx        # 테마 갤러리
+      reference/page.tsx    # 레퍼런스
+      guide/page.tsx        # 영상 가이드
+      support/page.tsx      # 쇼핑몰 이전 지원
+      policy/page.tsx       # 이용약관 / 개인정보처리방침
+    (ezybrand)/           # 이지브랜드, brand.ezyops.co.kr (자체 root layout, ezybrand.css)
+      brand/page.tsx, brand/contact/page.tsx
+    api/ezybrand-contact/route.ts  # POST: 이지브랜드 문의 이메일 발송 (Resend)
     api/contact/route.ts  # POST: 견적 요청 이메일 발송 (Resend)
   components/
     home/                 # 홈 섹션 컴포넌트 (HeroSection, ServiceSection 등)
@@ -77,6 +81,16 @@ vercel env rm RESEND_API_KEY production
 - **계정 주의**: gh / vercel 모두 `mmonstar` 계정이어야 한다. `minsuhya` 계정이면
   `git push`는 403, `vercel` 명령은 Not authorized로 실패한다.
   전환: `gh auth switch --user mmonstar`
+
+## 이지브랜드 (brand.ezyops.co.kr)
+
+같은 Vercel 프로젝트가 두 사이트를 서비스한다. `next.config.ts`의 host rewrite가
+`brand.ezyops.co.kr/*`를 `/brand/*`로 연결하고, 프로덕션의 다른 호스트에서 `/brand`로 오면
+brand.ezyops.co.kr로 보낸다. 로컬과 프리뷰에서는 `/brand`로 연다.
+
+- 내부 링크는 `src/lib/ezybrand.ts`의 `ezybrandHome`, `ezybrandContact`를 쓴다 (`/brand` 유무가 환경마다 다름)
+- 두 사이트는 root layout과 CSS가 분리돼 있다. 글자 크기 `type-*`, 화면 폭 `tablet/desktop/wide`는 `ezybrand.css`에만 있다
+- `public/images/ezybrand/function-{2,3,6,7}.webp`는 움직이는 이미지라 `unoptimized`로 둔다
 
 ## Key Conventions
 
