@@ -6,7 +6,7 @@ const BASE = process.env.NEXT_PUBLIC_EZYBRAND_BASE ?? '/brand';
 export const ezybrandHome = BASE || '/';
 export const ezybrandContact = `${BASE}/contact`;
 
-export const INSTAGRAM_URL = 'https://www.instagram.com/ezybrand_official/';
+export const INSTAGRAM_URL = 'https://www.instagram.com/ezybrand_kr/';
 
 export const NAV_ITEMS = [
   { id: 'service-section', label: '서비스 소개' },
