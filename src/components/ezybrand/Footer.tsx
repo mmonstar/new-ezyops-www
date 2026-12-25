@@ -7,7 +7,7 @@ export default function Footer() {
       <p>주소: 경기도 성남시 수정구 금토동 422-1 판교이노베이션랩 603~604호</p>
       <p>
         이메일:{' '}
-        <a href="mailto:inbound@mmonstar.co.kr">INBOUND@MMONSTAR.CO.KR</a>
+        <a href="mailto:mmonstar@mmonstar.co.kr">mmonstar@mmonstar.co.kr</a>
       </p>
       <p className="flex flex-col gap-2 tablet:flex-row tablet:items-center tablet:gap-3">
         <a href="tel:031-8023-9666">T. 031-8023-9666</a>
