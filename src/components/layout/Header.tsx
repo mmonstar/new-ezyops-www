@@ -59,9 +59,9 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-[#eeeeee] bg-white/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between px-5">
-        <h1 className="text-xl font-extrabold tracking-tight">
+        <p className="text-xl font-extrabold tracking-tight">
           <Link href="/">EzyOps</Link>
-        </h1>
+        </p>
 
         {/* Desktop GNB */}
         <nav className="hidden items-center gap-8 lg:flex" aria-label="주요 메뉴">

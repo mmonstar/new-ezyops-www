@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: '레퍼런스',
   description:
     '이지옵스 구축 사례. 다이소몰, 엔터식스, 패션플러스 등 다양한 기업이 이지옵스와 함께 성장하고 있습니다.',
+  alternates: { canonical: '/reference' },
 };
 
 const REFERENCES = [
@@ -29,7 +30,7 @@ export default function ReferencePage() {
     <div className="py-20 sm:py-24">
       <div className="mx-auto max-w-[1200px] px-5">
         <FadeIn>
-          <h2 className="mb-4 text-center text-3xl font-bold">레퍼런스</h2>
+          <h1 className="mb-4 text-center text-3xl font-bold">레퍼런스</h1>
           <p className="mb-14 text-center text-base leading-relaxed text-[#4a4a4a]">
             대형 종합몰부터 브랜드몰까지,
             <br className="hidden sm:block" />

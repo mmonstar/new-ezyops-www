@@ -4,10 +4,11 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import FloatingSidebar from '@/components/layout/FloatingSidebar';
 import GoogleTag from '@/components/analytics/GoogleTag';
+import { EZYOPS_URL } from '@/lib/ezyops';
 import { ContactModalProvider } from '@/hooks/useContactModal';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://ezyops.co.kr'),
+  metadataBase: new URL(EZYOPS_URL),
   title: {
     default: '이지옵스 | 원클릭 커머스 솔루션',
     template: '%s | 이지옵스',

@@ -43,7 +43,7 @@ export default function ThemeGallery() {
     <div className="py-20 sm:py-24">
       <div className="mx-auto max-w-[1200px] px-5">
         <FadeIn>
-          <h2 className="mb-4 text-center text-3xl font-bold">테마</h2>
+          <h1 className="mb-4 text-center text-3xl font-bold">테마</h1>
           <p className="mb-14 text-center text-base leading-relaxed text-[#4a4a4a]">
             업종과 컨셉에 맞는 테마를 선택하면 쇼핑몰의 절반은 완성입니다.
             <br className="hidden sm:block" />

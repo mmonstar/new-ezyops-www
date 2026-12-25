@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: '서비스 플랜',
   description:
     '이지옵스 서비스 플랜 안내. Ezy Mall의 관리기능, 프론트기능, 종합몰 특화기능과 기술 스택, 가격 정보를 확인하세요.',
+  alternates: { canonical: '/plan' },
 };
 
 const ADMIN_FEATURES = [
@@ -66,7 +67,7 @@ export default function PlanPage() {
     <div className="py-20 sm:py-24">
       <div className="mx-auto max-w-[1200px] px-5">
         <FadeIn>
-          <h2 className="mb-4 text-center text-3xl font-bold">서비스 플랜</h2>
+          <h1 className="mb-4 text-center text-3xl font-bold">서비스 플랜</h1>
           <p className="mb-14 text-center text-base leading-relaxed text-[#4a4a4a]">
             비즈니스 규모와 목표에 맞는 플랜을 제안해 드립니다.
             <br className="hidden sm:block" />

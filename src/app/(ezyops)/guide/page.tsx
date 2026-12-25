@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: '동영상 가이드',
   description:
     '이지옵스 동영상 가이드. 1분 완성 쇼핑몰 구축부터 블록 구성, 콘텐츠 관리까지 영상으로 쉽게 배워보세요.',
+  alternates: { canonical: '/guide' },
 };
 
 const GUIDES = [
@@ -44,7 +45,7 @@ export default function GuidePage() {
     <div className="py-20 sm:py-24">
       <div className="mx-auto max-w-[1200px] px-5">
         <FadeIn>
-          <h2 className="mb-4 text-center text-3xl font-bold">동영상 가이드</h2>
+          <h1 className="mb-4 text-center text-3xl font-bold">동영상 가이드</h1>
           <p className="mb-14 text-center text-base leading-relaxed text-[#4a4a4a]">
             이지옵스 활용법을 영상으로 쉽고 빠르게 배워보세요.
           </p>

@@ -2,10 +2,19 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import FadeIn from '@/components/ui/FadeIn';
 
-export const metadata: Metadata = {
-  title: '약관 및 정책',
-  description: '이지옵스 이용약관 및 개인정보처리방침 안내.',
-};
+type PolicyProps = { searchParams: Promise<{ type?: string }> };
+
+export async function generateMetadata({
+  searchParams,
+}: PolicyProps): Promise<Metadata> {
+  const { type } = await searchParams;
+  return {
+    title: '약관 및 정책',
+    description: '이지옵스 이용약관 및 개인정보처리방침 안내.',
+    // The terms are the default tab; the privacy policy is separate content.
+    alternates: { canonical: type === '3' ? '/policy?type=3' : '/policy' },
+  };
+}
 
 const TERMS_SECTIONS = [
   {
@@ -69,11 +78,7 @@ const PRIVACY_SECTIONS = [
   },
 ] as const;
 
-export default async function PolicyPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ type?: string }>;
-}) {
+export default async function PolicyPage({ searchParams }: PolicyProps) {
   const { type } = await searchParams;
   const isPrivacy = type === '3';
   const sections = isPrivacy ? PRIVACY_SECTIONS : TERMS_SECTIONS;
@@ -82,9 +87,9 @@ export default async function PolicyPage({
     <div className="py-20 sm:py-24">
       <div className="mx-auto max-w-[840px] px-5">
         <FadeIn>
-          <h2 className="mb-10 text-center text-3xl font-bold">
+          <h1 className="mb-10 text-center text-3xl font-bold">
             약관 및 정책
-          </h2>
+          </h1>
 
           {/* Tabs */}
           <div className="mb-12 flex justify-center gap-2">

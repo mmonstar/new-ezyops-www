@@ -1,3 +1,5 @@
+import type { Metadata } from 'next';
+import StructuredData from '@/components/home/StructuredData';
 import HeroSection from '@/components/home/HeroSection';
 import AnchorNav from '@/components/home/AnchorNav';
 import StructureSection from '@/components/home/StructureSection';
@@ -15,9 +17,20 @@ import RelocationSection from '@/components/home/RelocationSection';
 import PlugSection from '@/components/home/PlugSection';
 import FootBannerSection from '@/components/home/FootBannerSection';
 
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+  verification: {
+    other: {
+      // Removing this drops the site from Naver Search Advisor.
+      'naver-site-verification': '9f61659797e983d9a1d04289de67f604533f587e',
+    },
+  },
+};
+
 export default function HomePage() {
   return (
     <>
+      <StructuredData />
       <HeroSection />
       <AnchorNav />
       <StructureSection />

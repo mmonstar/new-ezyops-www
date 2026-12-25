@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: '쇼핑몰 이전 지원',
   description:
     '이지옵스 쇼핑몰 이전 지원. 기존 쇼핑몰의 상품, 회원, 주문 데이터를 안전하게 이전해 드립니다. 전담 매니저가 전 과정을 함께합니다.',
+  alternates: { canonical: '/support' },
 };
 
 const STEPS = [
@@ -50,9 +51,9 @@ export default function SupportPage() {
     <div className="py-20 sm:py-24">
       <div className="mx-auto max-w-[1200px] px-5">
         <FadeIn>
-          <h2 className="mb-4 text-center text-3xl font-bold">
+          <h1 className="mb-4 text-center text-3xl font-bold">
             쇼핑몰 이전 지원
-          </h2>
+          </h1>
           <p className="mb-12 text-center text-base leading-relaxed text-[#4a4a4a]">
             솔루션을 바꾸는 일, 생각보다 어렵지 않습니다.
             <br className="hidden sm:block" />

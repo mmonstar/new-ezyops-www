@@ -25,14 +25,14 @@ export default function HeroSection() {
         <p className="mb-4 text-sm font-semibold tracking-[0.3em] text-white/80">
           EZYOPS
         </p>
-        <h2 className="mb-5 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+        <p className="mb-5 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
           START BUILD UP
           <br />
           1MINUTE
-        </h2>
-        <p className="mb-10 text-base leading-relaxed text-white/85 sm:text-lg">
-          대형 온라인 기업으로 성장을 위한 원클릭 커머스 솔루션
         </p>
+        <h1 className="mb-10 text-base leading-relaxed text-white/85 sm:text-lg">
+          대형 온라인 기업으로 성장을 위한 원클릭 커머스 솔루션
+        </h1>
 
         <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
           <button
