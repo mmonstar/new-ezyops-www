@@ -157,19 +157,20 @@ export default function QuickInquiry() {
   return (
     <div className="relative">
       {bannerShown && (
-        <div className="absolute right-[64px] bottom-0 flex w-[232px] items-start rounded-2xl bg-white shadow-[0_4px_24px_rgba(0,0,0,0.2)]">
+        <div className="absolute right-[64px] bottom-0 flex w-[232px] items-start rounded-2xl bg-[#fbe100] text-ink shadow-[0_4px_24px_rgba(0,0,0,0.2)]">
           <button
             type="button"
             onClick={openForm}
             className="flex-1 py-3.5 pl-4 text-left text-[14px] leading-[1.4] font-medium"
           >
+            <span className="block text-[17px] font-bold">문의하기</span>
             문의사항을 남겨주시면 담당자가 즉시 연락을 드립니다.
           </button>
           <button
             type="button"
             aria-label="안내 닫기"
             onClick={() => setBannerShown(false)}
-            className="flex size-10 shrink-0 items-center justify-center text-ink-faint"
+            className="flex size-10 shrink-0 items-center justify-center"
           >
             {CLOSE_ICON}
           </button>
@@ -178,9 +179,11 @@ export default function QuickInquiry() {
       <button
         type="button"
         onClick={openForm}
-        className="flex size-[52px] items-center justify-center rounded-full bg-brand text-[14px] font-bold text-white shadow-[0_0_8px_rgba(0,0,0,0.2)]"
+        className="flex size-[52px] items-center justify-center rounded-full bg-[#fbe100] text-[13px] leading-[1.2] font-bold text-ink shadow-[0_0_8px_rgba(0,0,0,0.2)]"
       >
         문의
+        <br />
+        하기
       </button>
     </div>
   );
