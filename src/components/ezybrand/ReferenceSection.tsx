@@ -11,8 +11,8 @@ const REFERENCES = [
   },
   {
     category: '법률사무소',
-    name: '연우법률사무소',
-    href: 'https://yeonwoolaw.com/',
+    name: '법률사무소 역삼',
+    href: 'https://yeoksamlegal.com/',
     image: '/images/ezybrand/reference-yeonwoo.webp',
   },
 ];
