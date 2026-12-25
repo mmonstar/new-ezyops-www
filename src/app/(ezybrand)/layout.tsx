@@ -22,7 +22,14 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    images: ['/images/ezybrand/og.png'],
+    images: [
+      {
+        url: '/images/ezybrand/share.jpg',
+        width: 1200,
+        height: 630,
+        alt: '이지브랜드 - 보이는 것이 곧 가치가 됩니다',
+      },
+    ],
     type: 'website',
     locale: 'ko_KR',
     siteName: '이지브랜드',
