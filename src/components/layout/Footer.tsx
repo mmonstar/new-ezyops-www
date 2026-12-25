@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
           <div>
             <p className="mb-4 text-lg font-extrabold tracking-tight">EzyOps</p>
-            <div className="mb-4 flex gap-5 text-sm">
+            <div className="mb-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
               <Link
                 href="/policy?type=1"
                 className="font-medium text-[#4a4a4a] transition hover:text-[#101010]"
@@ -22,6 +22,12 @@ export default function Footer() {
               >
                 개인정보처리방침
               </Link>
+              <a
+                href="https://brand.ezyops.co.kr/"
+                className="font-medium text-[#4a4a4a] transition hover:text-[#101010]"
+              >
+                이지브랜드 | 기업 홈페이지 제작
+              </a>
             </div>
             <address className="text-xs not-italic leading-relaxed text-[#4a4a4a]">
               (주)엠몬스타 | 대표: 장한필 | 사업자등록번호: 792-81-00850 |

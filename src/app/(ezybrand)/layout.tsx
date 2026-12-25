@@ -11,7 +11,7 @@ const blinker = Blinker({
   variable: '--font-blinker',
 });
 
-const title = '기업 홈페이지 제작·SNS 영상 제작 | 이지브랜드';
+const title = '이지브랜드 | 기업 홈페이지 제작·SNS 영상 제작';
 const description =
   '기업 홈페이지 제작 월 39,900원부터(부가세 별도). 반응형 디자인, SSL, 기본 검색 최적화를 포함하고 SNS 이미지 게시물과 쇼츠·릴스 영상까지 이지브랜드가 한번에 제작해드립니다.';
 

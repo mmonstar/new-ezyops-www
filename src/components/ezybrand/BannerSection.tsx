@@ -11,6 +11,8 @@ type Phase = 'intro' | 'circle' | 'banner';
 const INTRO_MS = 1000;
 const CIRCLE_MS = 1000;
 
+const NAME_CLASS =
+  'mb-4 text-[16px] leading-[1.4] font-semibold tablet:mb-5 tablet:text-[20px] desktop:text-[26px]';
 const HEADLINE_CLASS =
   'font-display text-[42px] leading-[1.2] font-semibold tablet:text-[60px] desktop:text-[90px] wide:text-[140px]';
 const SUBLINE_CLASS =
@@ -72,9 +74,12 @@ export default function BannerSection() {
 
       {/* Keyed by banner so the text animates in again when the banner changes */}
       <div key={showBanner ? 'banner' : 'intro'} className={TEXT_BOX_CLASS}>
-        <h1 className={`${HEADLINE_CLASS} animate-intro-text`}>
-          {showBanner ? 'Be Seen. Be Remembered.' : 'Shine a Light on Your Brand.'}
+        <h1 className={`${NAME_CLASS} animate-intro-text`}>
+          이지브랜드, 기업 홈페이지와 SNS 콘텐츠 제작
         </h1>
+        <p className={`${HEADLINE_CLASS} animate-intro-text`}>
+          {showBanner ? 'Be Seen. Be Remembered.' : 'Shine a Light on Your Brand.'}
+        </p>
         <p className={`${SUBLINE_CLASS} animate-intro-text`}>
           {showBanner
             ? '보이는 것이 곧 가치가 됩니다'
