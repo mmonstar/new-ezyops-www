@@ -31,7 +31,11 @@ export const metadata: Metadata = {
   verification: {
     google: 'IOUJRqnkpVarbuQxaurIw6aXobRIfIaIEpLxO_JiHTg',
     other: {
-      'naver-site-verification': '493807569d5291f3a0c96f1e91adc161d0d06d1e',
+      // The first code is the current Search Advisor account, the second an older one.
+      'naver-site-verification': [
+        'f54dfe75b2c86ee29c8571800b30904558a82b30',
+        '493807569d5291f3a0c96f1e91adc161d0d06d1e',
+      ],
     },
   },
 };
