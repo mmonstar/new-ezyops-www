@@ -31,7 +31,7 @@ export default function HeroSection() {
           1MINUTE
         </p>
         <h1 className="mb-10 text-base leading-relaxed text-white/85 sm:text-lg">
-          대형 온라인 기업으로 성장을 위한 원클릭 커머스 솔루션
+          이지옵스, 대형 온라인 기업으로 성장을 위한 원클릭 커머스 솔루션
         </h1>
 
         <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
