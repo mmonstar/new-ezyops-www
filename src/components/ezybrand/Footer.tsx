@@ -9,7 +9,6 @@ export default function Footer() {
         이메일:{' '}
         <a href="mailto:mmonstar@mmonstar.co.kr">mmonstar@mmonstar.co.kr</a>
       </p>
-      <p>F. 031-8023-9667</p>
       <p className="text-ink-faint">©M.MONSTAR. All rights reserved.</p>
     </footer>
   );
