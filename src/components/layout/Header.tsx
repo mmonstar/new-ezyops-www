@@ -13,7 +13,7 @@ const SUPPORT_MENU = [
     external: true,
   },
   { label: '동영상 가이드', href: '/guide', external: false },
-  { label: '견적 요청', href: null, external: false },
+  { label: '문의하기', href: null, external: false },
   { label: '쇼핑몰 이전 지원', href: '/support', external: false },
   {
     label: '블로그',
@@ -181,7 +181,7 @@ export default function Header() {
             onClick={() => open()}
             className="hidden rounded-full bg-[#101010] px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-[#333] lg:block"
           >
-            견적 요청
+            문의하기
           </button>
 
           {/* Mobile hamburger */}
@@ -290,7 +290,7 @@ export default function Header() {
               }}
               className="mt-6 rounded-full bg-[#101010] px-6 py-3 text-sm font-semibold text-white"
             >
-              견적 요청
+              문의하기
             </button>
           </nav>
         </div>,

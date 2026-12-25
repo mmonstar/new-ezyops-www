@@ -6,7 +6,6 @@ const BASE = process.env.NEXT_PUBLIC_EZYBRAND_BASE ?? '/brand';
 export const ezybrandHome = BASE || '/';
 export const ezybrandContact = `${BASE}/contact`;
 
-export const KAKAO_CHAT_URL = 'http://pf.kakao.com/_xeFxaxen/chat';
 export const INSTAGRAM_URL = 'https://www.instagram.com/ezybrand_official/';
 
 export const NAV_ITEMS = [

@@ -10,7 +10,7 @@ interface QuoteButtonProps {
 }
 
 export default function QuoteButton({
-  label = '견적 요청',
+  label = '문의하기',
   inquiryType,
   variant = 'primary',
   className = '',

@@ -85,7 +85,7 @@ export default function ContactModal() {
       className="fixed inset-0 z-[100] flex items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
-      aria-label="견적 요청"
+      aria-label="문의하기"
     >
       <button
         type="button"
@@ -129,7 +129,7 @@ export default function ContactModal() {
           </div>
         ) : (
           <>
-            <h3 className="mb-1 text-xl font-bold">견적 요청</h3>
+            <h3 className="mb-1 text-xl font-bold">문의하기</h3>
             <p className="mb-6 text-sm text-[#4a4a4a]">
               아래 내용을 작성해 주시면 담당자가 빠르게 연락드립니다.
             </p>
@@ -167,7 +167,7 @@ export default function ContactModal() {
                   name="ideation"
                   rows={6}
                   defaultValue={IDEATION_PLACEHOLDER}
-                  className="rounded-xl border border-[#eeeeee] px-4 py-2.5 text-sm leading-relaxed outline-none transition focus:border-[#101010]"
+                  className="rounded-lg border border-[#eeeeee] px-4 py-2.5 text-sm leading-relaxed outline-none transition focus:border-[#101010]"
                 />
               </label>
 

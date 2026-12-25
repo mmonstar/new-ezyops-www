@@ -40,7 +40,7 @@ export default function HeroSection() {
             onClick={() => open()}
             className="w-48 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#101010] transition hover:bg-white/90"
           >
-            견적 요청
+            문의하기
           </button>
           <a
             href="https://www.youtube.com/watch?v=iI4EFTnoWdw"

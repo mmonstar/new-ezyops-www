@@ -1,8 +1,7 @@
 'use client';
 
-import Image from 'next/image';
-import { trackEzybrandKakaoClick } from '@/lib/analytics';
-import { INSTAGRAM_URL, KAKAO_CHAT_URL } from '@/lib/ezybrand';
+import QuickInquiry from '@/components/ezybrand/QuickInquiry';
+import { INSTAGRAM_URL } from '@/lib/ezybrand';
 
 const BUTTON_CLASS =
   'flex size-[52px] items-center justify-center overflow-hidden rounded-full';
@@ -10,22 +9,7 @@ const BUTTON_CLASS =
 export default function FloatingButtons() {
   return (
     <div className="fixed right-0 bottom-0 z-10 flex flex-col gap-4 p-5">
-      <a
-        href={KAKAO_CHAT_URL}
-        target="_blank"
-        rel="noopener"
-        aria-label="카카오톡 채널 상담"
-        onClick={trackEzybrandKakaoClick}
-        className={`${BUTTON_CLASS} bg-[#fbe100]`}
-      >
-        <Image
-          src="/images/ezybrand/kakao.webp"
-          alt=""
-          width={104}
-          height={52}
-          className="max-w-none"
-        />
-      </a>
+      <QuickInquiry />
       <a
         href={INSTAGRAM_URL}
         target="_blank"

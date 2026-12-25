@@ -2,8 +2,9 @@ import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
 // Form field name, label used in the e-mail, and whether it must be filled in.
+// The floating quick form leaves the company optional.
 const FIELDS = [
-  ['company', '회사명', true],
+  ['company', '회사명', false],
   ['name', '담당자 이름', true],
   ['phone', '휴대폰 번호', true],
   ['email', '이메일', true],
@@ -76,7 +77,7 @@ export async function POST(request: Request) {
       from,
       to,
       replyTo: values.email,
-      subject: `[이지브랜드 홈페이지] ${values.service} - ${values.company} ${values.name}`,
+      subject: `[이지브랜드 홈페이지] ${values.service} - ${`${values.company} ${values.name}`.trim()}`,
       html,
     });
 

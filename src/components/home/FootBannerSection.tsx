@@ -26,7 +26,7 @@ export default function FootBannerSection() {
             onClick={() => open()}
             className="rounded-full bg-white px-10 py-3.5 text-sm font-semibold text-[#101010] transition hover:bg-white/90"
           >
-            견적 요청
+            문의하기
           </button>
         </FadeIn>
       </div>

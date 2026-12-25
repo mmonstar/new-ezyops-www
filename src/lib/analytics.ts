@@ -40,9 +40,3 @@ export function trackEzybrandInquirySubmitted() {
   window.gtag('event', 'ezybrand_inquiry', { send_to: EZYBRAND_GA4_IDS });
   window.gtag('event', 'conversion', { send_to: ADS_INQUIRY_CONVERSION });
 }
-
-/** 이지브랜드: KakaoTalk channel click. GA4 only, not an Ads conversion. */
-export function trackEzybrandKakaoClick() {
-  if (typeof window.gtag !== 'function') return;
-  window.gtag('event', 'ezybrand_kakao_click', { send_to: EZYBRAND_GA4_IDS });
-}

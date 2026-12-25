@@ -2,8 +2,8 @@
 
 import { useState, type FormEvent } from 'react';
 import Link from 'next/link';
-import { trackEzybrandInquirySubmitted } from '@/lib/analytics';
 import { INQUIRY_SERVICES, ezybrandHome } from '@/lib/ezybrand';
+import { sendEzybrandInquiry } from '@/lib/ezybrandInquiry';
 
 type SubmitState = 'idle' | 'loading' | 'success' | 'error';
 
@@ -23,24 +23,11 @@ export default function InquiryForm() {
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const payload = Object.fromEntries(new FormData(e.currentTarget));
-
     setSubmitState('loading');
     setErrorMessage('');
 
     try {
-      const res = await fetch('/api/ezybrand-contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
-
-      if (!res.ok) {
-        const data = await res.json().catch(() => null);
-        throw new Error(data?.error ?? '전송에 실패했습니다.');
-      }
-
-      trackEzybrandInquirySubmitted();
+      await sendEzybrandInquiry(e.currentTarget);
       setSubmitState('success');
     } catch (err) {
       setSubmitState('error');
