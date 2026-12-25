@@ -13,6 +13,7 @@ import CtaSection from '@/components/ezybrand/CtaSection';
 import FloatingButtons from '@/components/ezybrand/FloatingButtons';
 import Footer from '@/components/ezybrand/Footer';
 import Navigation from '@/components/ezybrand/Navigation';
+import StructuredData from '@/components/ezybrand/StructuredData';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
@@ -21,6 +22,7 @@ export const metadata: Metadata = {
 export default function EzybrandHomePage() {
   return (
     <>
+      <StructuredData />
       <Navigation startsOnDark />
       <main>
         <BannerSection />
