@@ -4,8 +4,8 @@ import { GOOGLE_TAG_ID } from '@/lib/analytics';
 // Production deployments only, so local and preview visits stay out of the
 // GA4 and Google Ads numbers.
 //
-// extraIds: further GA4 properties that should also receive the page's data.
-export default function GoogleTag({ extraIds = [] }: { extraIds?: string[] }) {
+// ids: every destination that receives the page's data. The first one loads the tag.
+export default function GoogleTag({ ids = [GOOGLE_TAG_ID] }: { ids?: string[] }) {
   if (process.env.VERCEL_ENV !== 'production') return null;
 
   return (
@@ -14,10 +14,10 @@ export default function GoogleTag({ extraIds = [] }: { extraIds?: string[] }) {
         {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-${[GOOGLE_TAG_ID, ...extraIds].map((id) => `gtag('config', '${id}');`).join('\n')}`}
+${ids.map((id) => `gtag('config', '${id}');`).join('\n')}`}
       </Script>
       <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG_ID}`}
+        src={`https://www.googletagmanager.com/gtag/js?id=${ids[0]}`}
         strategy="afterInteractive"
       />
     </>

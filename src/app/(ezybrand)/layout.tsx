@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Blinker } from 'next/font/google';
 import './ezybrand.css';
 import GoogleTag from '@/components/analytics/GoogleTag';
-import { EZYBRAND_GA4_ID } from '@/lib/analytics';
+import { EZYBRAND_TAG_IDS } from '@/lib/analytics';
 import { EZYBRAND_URL } from '@/lib/ezybrand';
 
 const blinker = Blinker({
@@ -49,7 +49,7 @@ export default function EzybrandLayout({
       </head>
       <body>
         {children}
-        <GoogleTag extraIds={[EZYBRAND_GA4_ID]} />
+        <GoogleTag ids={EZYBRAND_TAG_IDS} />
       </body>
     </html>
   );
