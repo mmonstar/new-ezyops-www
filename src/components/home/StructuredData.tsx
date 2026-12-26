@@ -22,7 +22,10 @@ const GRAPH = {
         addressLocality: '성남시 수정구',
         streetAddress: '금토동 422-1 판교이노베이션랩 601~604호',
       },
-      sameAs: ['https://www.instagram.com/ezyops_official/'],
+      sameAs: [
+        'https://www.instagram.com/ezyops_official/',
+        'https://blog.naver.com/ezyops_official',
+      ],
     },
     {
       '@type': 'WebSite',
