@@ -16,11 +16,6 @@ const SUPPORT_MENU = [
   { label: '문의하기', href: null, external: false },
   { label: '쇼핑몰 이전 지원', href: '/support', external: false },
   {
-    label: '블로그',
-    href: 'https://blog.naver.com/mmonstar_solution',
-    external: true,
-  },
-  {
     label: '이지옵스 소개서',
     href: '/files/이지옵스_제안서.pdf',
     external: true,
