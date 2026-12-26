@@ -15,6 +15,7 @@ import CalculateSection from '@/components/home/CalculateSection';
 import AppSection from '@/components/home/AppSection';
 import RelocationSection from '@/components/home/RelocationSection';
 import PlugSection from '@/components/home/PlugSection';
+import FaqSection from '@/components/home/FaqSection';
 import FootBannerSection from '@/components/home/FootBannerSection';
 
 export const metadata: Metadata = {
@@ -46,6 +47,7 @@ export default function HomePage() {
       <AppSection />
       <RelocationSection />
       <PlugSection />
+      <FaqSection />
       <FootBannerSection />
     </>
   );

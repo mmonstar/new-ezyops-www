@@ -15,6 +15,7 @@ export const HOME_SECTIONS = [
   { id: 'calculate', label: '정산 관리' },
   { id: 'app', label: '모바일 앱' },
   { id: 'relocation', label: '쇼핑몰 이전' },
+  { id: 'faq', label: '자주 묻는 질문' },
 ] as const;
 
 export default function AnchorNav() {
