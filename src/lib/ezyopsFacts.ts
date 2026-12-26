@@ -1,7 +1,7 @@
 /**
  * Facts about 이지옵스 shared by the FAQ on the home page, the JSON-LD and
  * /llms.txt, so people and AI answers read the same thing. Only state what the
- * site itself says. 이지허브(Ezy HUB) is no longer run: leave it out.
+ * site itself says.
  */
 export const EZYOPS_SUMMARY =
   '이지옵스(EzyOps)는 (주)엠몬스타가 제공하는 쇼핑몰 구축·운영 솔루션입니다. 브랜드몰부터 여러 셀러가 입점하는 대형 종합몰까지 만들고, 상품·주문·회원 관리와 매출통계, 정산을 하나의 관리자 화면에서 처리합니다.';
@@ -15,6 +15,11 @@ export const EZYOPS_FAQS = [
     question: '여러 셀러가 입점하는 종합몰도 만들 수 있나요?',
     answer:
       '네. 입점 셀러 전용 어드민, 입점 신청·승인, 상품 검수와 판매 권한 관리, 셀러별 수수료·정산 자동 계산 기능을 제공합니다. 셀러는 자신의 상품과 주문만 관리하고, 운영자는 전체 입점사를 한눈에 볼 수 있습니다.',
+  },
+  {
+    question: '오픈마켓 판매도 함께 관리할 수 있나요?',
+    answer:
+      '네. 이지허브(Ezy HUB) 기능으로 오픈마켓 등 외부 판매 채널을 연동해 상품 등록부터 주문 수집까지 처리하고, 입점 셀러와 파트너사의 상품, 주문, 정산을 함께 관리할 수 있습니다.',
   },
   {
     question: '비용은 얼마인가요?',
