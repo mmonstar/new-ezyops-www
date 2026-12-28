@@ -15,19 +15,23 @@ const title = '이지브랜드 | 기업 홈페이지 제작·SNS 영상 제작';
 const description =
   '기업 홈페이지 제작 월 39,900원부터(부가세 별도). 반응형 디자인, SSL, 기본 검색 최적화를 포함하고 SNS 이미지 게시물과 쇼츠·릴스 영상까지 이지브랜드가 한번에 제작해드립니다.';
 
+// Shown in link previews (KakaoTalk etc.), kept to one short line each
+const shareTitle = '이지브랜드';
+const shareDescription = '기업 홈페이지·SNS 영상 제작';
+
 export const metadata: Metadata = {
   metadataBase: new URL(EZYBRAND_URL),
   title,
   description,
   openGraph: {
-    title,
-    description,
+    title: shareTitle,
+    description: shareDescription,
     images: [
       {
-        url: '/images/ezybrand/share.jpg',
+        url: '/images/ezybrand/share-2.jpg',
         width: 1200,
         height: 630,
-        alt: '이지브랜드 - 보이는 것이 곧 가치가 됩니다',
+        alt: '이지브랜드 - 기업 홈페이지',
       },
     ],
     type: 'website',
